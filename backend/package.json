@@ -1,0 +1,24 @@
+{
+  "name": "shuyuan-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js --juese gongyingshang",
+    "dev:gongyingshang": "node ./index.js --juese gongyingshang",
+    "dev:shitang": "node ./index.js --juese shitang",
+    "dev:xuexiao": "node ./index.js --juese xuexiao",
+    "ceshi": "node ./ceshiBackend.js"
+  },
+  "keywords": [
+    "traceability",
+    "school-canteen"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "学校食堂食品溯源系统 业务后端",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

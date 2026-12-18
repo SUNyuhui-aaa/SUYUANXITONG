@@ -1,0 +1,502 @@
+[
+  {
+    "index": 0,
+    "previousHash": "0",
+    "timestamp": 1733011200000,
+    "data": {
+      "leixing": "genesis",
+      "miaoshu": "学校食堂食品溯源链创世区块"
+    },
+    "hash": "cac2c096dcd0d658728953c3f15f375d0d8628ed189577cd97522c75101a7aa4",
+    "nonce": 0
+  },
+  {
+    "index": 1,
+    "previousHash": "cac2c096dcd0d658728953c3f15f375d0d8628ed189577cd97522c75101a7aa4",
+    "timestamp": 1796628870177,
+    "data": {
+      "leixing": "shangpin",
+      "yewu": {
+        "id": "SP-001",
+        "mingcheng": "西红柿",
+        "pinlei": "蔬菜",
+        "guige": "500g/份",
+        "danwei": "kg",
+        "shengchanChangjia": "绿源蔬菜基地",
+        "baozhiqi": "7天",
+        "jianyanBaogao": "JY-2026-1207",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "p0+qpPxf/RsZWG7mXZ8CAqcYM4q0mm7y/xF878g86K14p8pK28tPMuUdK7Y5IMSPmxj2G1RogZX9hwirVQ1lBg==",
+        "shijian": 1796628870130
+      }
+    },
+    "hash": "000af56f642328661f4977ec1b509756ffc77a8d2bcc55e1eeede584d8c85e03",
+    "nonce": 267
+  },
+  {
+    "index": 2,
+    "previousHash": "000af56f642328661f4977ec1b509756ffc77a8d2bcc55e1eeede584d8c85e03",
+    "timestamp": 1796628870207,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "songhuo",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": 120,
+        "danwei": "kg",
+        "gongyingshang": "绿源蔬菜配送",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "冷链配送",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "unNShEeUvExi6TL2Ju/ngcGhUstOhn2o7oyEaV0SOQTXlFTGSlFRi6dEb5+H1vOsXODKz4DMu2/Xgh3YslMcAQ==",
+        "shijian": 1796628870188
+      }
+    },
+    "hash": "00069ceb45282cbfa8499a26252dd4b6d8659aeb8ea784c45476deaa45070a59",
+    "nonce": 4974
+  },
+  {
+    "index": 3,
+    "previousHash": "00069ceb45282cbfa8499a26252dd4b6d8659aeb8ea784c45476deaa45070a59",
+    "timestamp": 1796628870250,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "jianyan",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "绿源蔬菜配送",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "2026-1207",
+        "beizhu": "",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "D3XdDoh/xoaasIEsbpTbGFt4Xd2WHn4IwiGuilMSjE4k/l8a9bQPo/+Au1p4uZFny+u7Is2uPOgsDAlfGOTFCQ==",
+        "shijian": 1796628870214
+      }
+    },
+    "hash": "000f3b1810c7d4288b29c3d9cfbce877e905264a9314e0a4a882b5e6d34789e6",
+    "nonce": 12934
+  },
+  {
+    "index": 4,
+    "previousHash": "000f3b1810c7d4288b29c3d9cfbce877e905264a9314e0a4a882b5e6d34789e6",
+    "timestamp": 1796628870367,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "caigou",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": 120,
+        "danwei": "kg",
+        "gongyingshang": "绿源蔬菜配送",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "TZ9R1LYFu4R5GAgt3TC11dZow3SjI2PmsvU0Maz2hThpb6/f9c+ZSMZ3LBlqyHd2eS7FeRtKI8TQDXQqYs1jBg==",
+        "shijian": 1796628870302
+      }
+    },
+    "hash": "000f59ef8f95cbb4d0358c0beb51f4721cecb54b463104e1b7ad34f2bbc4e071",
+    "nonce": 4514
+  },
+  {
+    "index": 5,
+    "previousHash": "000f59ef8f95cbb4d0358c0beb51f4721cecb54b463104e1b7ad34f2bbc4e071",
+    "timestamp": 1796628870395,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "yanshou",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": 120,
+        "danwei": "kg",
+        "gongyingshang": "",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "",
+        "beizhu": "索证索票齐全，感官验收合格",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "bTZDvDLvndryEJEED9Gg0m1sfJVor9qUMc5rabtCv1ku/QYABqUUci0OrUJ3GcGM15/8KkCV2mh6AIQbcSFPCQ==",
+        "shijian": 1796628870375
+      }
+    },
+    "hash": "000279709c5ed1b83359b01eb2843576d737c8a745ea3794c77c7c34f4280efc",
+    "nonce": 6509
+  },
+  {
+    "index": 6,
+    "previousHash": "000279709c5ed1b83359b01eb2843576d737c8a745ea3794c77c7c34f4280efc",
+    "timestamp": 1796628870408,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "chuku",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": 20,
+        "danwei": "kg",
+        "gongyingshang": "",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "午餐档口领用",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "oueCqijIPoiKccPMI2Xg50+Zgz3SxUt+x7sfUOLRJCSkmp4z4PZ9qfMSWzax2MW65yQz4XLQ/CaU/EkGFVIyAA==",
+        "shijian": 1796628870402
+      }
+    },
+    "hash": "000a66ca8b8963d7d444bce3d39852ad44e251215795cdd0277b3bfecec5af30",
+    "nonce": 1721
+  },
+  {
+    "index": 7,
+    "previousHash": "000a66ca8b8963d7d444bce3d39852ad44e251215795cdd0277b3bfecec5af30",
+    "timestamp": 1796628870513,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "jianguan",
+        "pici": "PC-20261207-001",
+        "shangpinId": "SP-001",
+        "shangpinMingcheng": "西红柿",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "JG-2026-1207",
+        "beizhu": "学校食品安全管理员抽检",
+        "dengjiJuese": "xuexiao"
+      },
+      "qianming": {
+        "juese": "xuexiao",
+        "gongkaiyao": "MCowBQYDK2VwAyEAtZE6Txdg74h7UgSLEcnsumrhNSInEue5D4GL4RQ9frc=",
+        "qianming": "D1NH+Q8ryaBAZhBcHXAs2J9yPRMmo99FGHNDNAvWP5VHEiMJm3Gi2OMg3JamOmG+HG88cDNep3oj5vO8ClpcCw==",
+        "shijian": 1796628870459
+      }
+    },
+    "hash": "00094ea99008b0ea72659e9036867a3e85dca2eb3f6ab2d8a8bf5000a0b52061",
+    "nonce": 1739
+  },
+  {
+    "index": 8,
+    "previousHash": "00094ea99008b0ea72659e9036867a3e85dca2eb3f6ab2d8a8bf5000a0b52061",
+    "timestamp": 1796628870523,
+    "data": {
+      "leixing": "shangpin",
+      "yewu": {
+        "id": "SP-002",
+        "mingcheng": "土鸡蛋",
+        "pinlei": "蛋类",
+        "guige": "30枚/箱",
+        "danwei": "箱",
+        "shengchanChangjia": "金鸡养殖合作社",
+        "baozhiqi": "30天",
+        "jianyanBaogao": "JY-2026-1208",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "1IvKlljP9lLKnS+Gqidz9LieklaK4k5s21Z7VyopqrL4tAG51DeGNw2bpD1HTg6pkwy+h+ZOEK6EhCBJYY6dBw==",
+        "shijian": 1796628870521
+      }
+    },
+    "hash": "000fe8136b1f7cf274650186620caba82ec5788863eecf553bf81c5215a2b974",
+    "nonce": 512
+  },
+  {
+    "index": 9,
+    "previousHash": "000fe8136b1f7cf274650186620caba82ec5788863eecf553bf81c5215a2b974",
+    "timestamp": 1796628870542,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "songhuo",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": 40,
+        "danwei": "箱",
+        "gongyingshang": "金鸡蛋品配送",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "冷链配送",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "LE8MG6UStimSVF+F8SXNd4AM93fucT9qOF3ePEaVJkuedw7zz4jahd7GbmQtxZQlLEAa/a2LD7JXyZAQ9kl3AA==",
+        "shijian": 1796628870530
+      }
+    },
+    "hash": "000d43f7f4987148a0ce70bc084fc54cd97984351894fa5e6a2b4bc371742551",
+    "nonce": 3793
+  },
+  {
+    "index": 10,
+    "previousHash": "000d43f7f4987148a0ce70bc084fc54cd97984351894fa5e6a2b4bc371742551",
+    "timestamp": 1796628870552,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "jianyan",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "金鸡蛋品配送",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "2026-1208",
+        "beizhu": "",
+        "dengjiJuese": "gongyingshang"
+      },
+      "qianming": {
+        "juese": "gongyingshang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA4AJKsBaH8uK2m0SnwHYiHrqJi2zvwO0PDz8viCARCP4=",
+        "qianming": "TW0/0+Z023oSUENesUJiaTNqkzFUKhrRrLS6JV1vyvXyd8ls+NGUvl4JQf9Qt1nJxsGFK/cbSk0kxUoJfvFBAA==",
+        "shijian": 1796628870549
+      }
+    },
+    "hash": "000664b99dfcc93cf612287a5cd7f6be7f301256f61fc1c8a95c66e659ec2ca1",
+    "nonce": 603
+  },
+  {
+    "index": 11,
+    "previousHash": "000664b99dfcc93cf612287a5cd7f6be7f301256f61fc1c8a95c66e659ec2ca1",
+    "timestamp": 1796628870567,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "caigou",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": 40,
+        "danwei": "箱",
+        "gongyingshang": "金鸡蛋品配送",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "Xct5ca7e2wREfKpvHEirgc4RIQMb1ItXtp0glYS03SrkKvnKYl35mPZbTSS4ojLBn0hyAmpGxxuk+J0ICJJ+Dg==",
+        "shijian": 1796628870558
+      }
+    },
+    "hash": "0009f4b066e89ea9ef28411ace8f7379fbe9ecb351682d1f2c7609b8bec60c77",
+    "nonce": 2718
+  },
+  {
+    "index": 12,
+    "previousHash": "0009f4b066e89ea9ef28411ace8f7379fbe9ecb351682d1f2c7609b8bec60c77",
+    "timestamp": 1796628870575,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "yanshou",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": 40,
+        "danwei": "箱",
+        "gongyingshang": "",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "",
+        "beizhu": "索证索票齐全，感官验收合格",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "+qVmQwfYwU6h2tSL0cU47DEIXI6S+o7huvc2Y8IxmX8e98m/T7veyG6tyPk+qPBb8pPGPeIRBeGyvAm8x+bBAA==",
+        "shijian": 1796628870573
+      }
+    },
+    "hash": "000baee6e6ed24dae2e9a2e03888394b4d557215833b8fe97d76a048a8bf192c",
+    "nonce": 216
+  },
+  {
+    "index": 13,
+    "previousHash": "000baee6e6ed24dae2e9a2e03888394b4d557215833b8fe97d76a048a8bf192c",
+    "timestamp": 1796628870585,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "chuku",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": 7,
+        "danwei": "箱",
+        "gongyingshang": "",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "午餐档口领用",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "Clbmh/sv23mf+02g1aHycJ/O88ACN58SV5bQSgG8nX4w7uBF9rGlUlyrwdBtAS4up/4Jrs1fxV5ScGR2J+r3Aw==",
+        "shijian": 1796628870581
+      }
+    },
+    "hash": "0006fe02feb2e67ba01045caf3c7b5cf3db145d28a9286142c69173a64ab0585",
+    "nonce": 766
+  },
+  {
+    "index": 14,
+    "previousHash": "0006fe02feb2e67ba01045caf3c7b5cf3db145d28a9286142c69173a64ab0585",
+    "timestamp": 1796628870604,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "jianguan",
+        "pici": "PC-20261207-002",
+        "shangpinId": "SP-002",
+        "shangpinMingcheng": "土鸡蛋",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "",
+        "jianyanJieguo": "合格",
+        "jianyanBaogaoHao": "JG-2026-1208",
+        "beizhu": "学校食品安全管理员抽检",
+        "dengjiJuese": "xuexiao"
+      },
+      "qianming": {
+        "juese": "xuexiao",
+        "gongkaiyao": "MCowBQYDK2VwAyEAtZE6Txdg74h7UgSLEcnsumrhNSInEue5D4GL4RQ9frc=",
+        "qianming": "6pBZP5s7euPShlC2vjSEZ/F1pRJfrIlxF/3X0WZpwI2+WZjvE+ccEwrfvmWwCQJbzaG+nLldz7a5eANgK7dCDA==",
+        "shijian": 1796628870592
+      }
+    },
+    "hash": "000a5afacc7ab5c7edca586ef4ab413da97a0196d2da3db6b49ff333623e9f4c",
+    "nonce": 3342
+  },
+  {
+    "index": 15,
+    "previousHash": "000a5afacc7ab5c7edca586ef4ab413da97a0196d2da3db6b49ff333623e9f4c",
+    "timestamp": 1796629989843,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "caigou",
+        "pici": "PC-20261207-001",
+        "shangpinId": "",
+        "shangpinMingcheng": "",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "VNURduDrhLAXvl7KPjjwf6y05ysRQYQYoPIJzyAuhE33qDcbDkjQtQSLSrxJ6HuJnoBzxcuXLCoRiXgSWtm7DA==",
+        "shijian": 1796629989789
+      }
+    },
+    "hash": "00029f40fd9ab6f2188c367a36bea093e603867d16ee9c5ec6f71f15cb322046",
+    "nonce": 2212
+  },
+  {
+    "index": 16,
+    "previousHash": "00029f40fd9ab6f2188c367a36bea093e603867d16ee9c5ec6f71f15cb322046",
+    "timestamp": 1796629992054,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "caigou",
+        "pici": "PC-20261207-001",
+        "shangpinId": "",
+        "shangpinMingcheng": "",
+        "shuliang": null,
+        "danwei": "",
+        "gongyingshang": "",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "G5xWjPWzrfOPd+6UGIYpGma4R+sPLoem0V47uscSP+xaGITn3kBsAor1Ncm57yluPsJkE+Hv/DbJXarO2v66AA==",
+        "shijian": 1796629992048
+      }
+    },
+    "hash": "00062c0373188a7a77756ef6c68c23184b5345a21381911ed2447bad569bd754",
+    "nonce": 1416
+  },
+  {
+    "index": 17,
+    "previousHash": "00062c0373188a7a77756ef6c68c23184b5345a21381911ed2447bad569bd754",
+    "timestamp": 1796630019366,
+    "data": {
+      "leixing": "danzheng",
+      "yewu": {
+        "danjuLeixing": "caigou",
+        "pici": "PC-20261207-001",
+        "shangpinId": "",
+        "shangpinMingcheng": "猪肉",
+        "shuliang": 120,
+        "danwei": "kg",
+        "gongyingshang": "",
+        "jianyanJieguo": "",
+        "jianyanBaogaoHao": "",
+        "beizhu": "",
+        "dengjiJuese": "shitang"
+      },
+      "qianming": {
+        "juese": "shitang",
+        "gongkaiyao": "MCowBQYDK2VwAyEA0i2TTufQMTan+FhaYY23PNXAyvBnl4YdXbYKSDd4wno=",
+        "qianming": "zzMNulQpy6YygxhMxNhqPjE6qbtwkC7kzAuXFhgqkW/bEvPKFB/bHtcb5LOY/a5ndI7AIt48ApTmhZG8KUJADA==",
+        "shijian": 1796630019362
+      }
+    },
+    "hash": "0005caaa19ccb6ca1cfa5ba8f59fe9ca360f45d849964eca24770488ac045440",
+    "nonce": 312
+  }
+]

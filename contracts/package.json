@@ -1,0 +1,25 @@
+{
+  "name": "shuyuan-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "node:gongyingshang": "node ./index.js --juese gongyingshang --p2p 2727 --api 3001",
+    "node:shitang": "node ./index.js --juese shitang --p2p 2728 --api 3002 --peers 127.0.0.1:2727",
+    "node:xuexiao": "node ./index.js --juese xuexiao --p2p 2729 --api 3003 --peers 127.0.0.1:2727,127.0.0.1:2728"
+  },
+  "keywords": [
+    "blockchain",
+    "traceability",
+    "school-canteen"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "学校食堂食品溯源系统 区块链节点",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "vorpal": "^1.12.0"
+  }
+}

@@ -1,0 +1,6 @@
+// P2P 节点之间交换的消息类型
+module.exports = {
+    QUERY_LATEST: 'QUERY_LATEST',
+    QUERY_ALL: 'QUERY_ALL',
+    RESPONSE_BLOCKCHAIN: 'RESPONSE_BLOCKCHAIN'
+};
